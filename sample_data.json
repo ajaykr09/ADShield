@@ -1,0 +1,27 @@
+{
+  "groups": [
+    {"name": "Domain Admins"},
+    {"name": "Finance_Group"},
+    {"name": "IT_Ops"},
+    {"name": "Backup_Operators"}
+  ],
+  "users": [
+    {"name": "alice"},
+    {"name": "bob"},
+    {"name": "svc-backup"},
+    {"name": "svc-replication"}
+  ],
+  "service_accounts": [
+    {"name": "svc-backup"},
+    {"name": "svc-replication"}
+  ],
+  "memberships": [
+    ["alice", "Finance_Group"],
+    ["Finance_Group", "IT_Ops"],
+    ["IT_Ops", "Domain Admins"],
+    ["svc-backup", "Backup_Operators"],
+    ["Backup_Operators", "IT_Ops"],
+    ["svc-replication", "IT_Ops"]
+  ]
+}
+
